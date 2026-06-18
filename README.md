@@ -2,7 +2,7 @@
 
 A full-stack, applied-AI proof of concept designed to monitor, detect, and forecast traffic congestion using Deep Learning, Computer Vision, and real-time social media data. 
 
-## 🚀 Features
+## Features
 
 This project tackles traffic intelligence from three different angles, brought together in a single React dashboard:
 
@@ -13,14 +13,14 @@ This project tackles traffic intelligence from three different angles, brought t
 3. **Live Twitter Event Detection:** 
    A real-time pipeline that scrapes live tweets regarding traffic. A rule-based NLP script categorizes the tweets to detect unpredictable edge cases like accidents, road repairs, and protests.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Frontend:** React.js, HTML, CSS
 * **Backend & Inference Serving:** Python, Flask, REST APIs
 * **Machine Learning:** TensorFlow / Keras (CNN & LSTM), Pandas, Scikit-learn, NumPy
 * **Data Pipelines:** Tweepy (Twitter API)
 
-## 📂 Project Structure
+## Project Structure
 
 * `/src`: The React frontend application containing the UI dashboard.
 * `/backend`: Contains the Python backend inference servers.
@@ -29,7 +29,7 @@ This project tackles traffic intelligence from three different angles, brought t
   * `tweets_realtime.py`: Script to continuously scrape and analyze traffic tweets.
   * `/models`: Directory storing the trained `.h5` and `.keras` models.
 
-## ⚙️ How to Run Locally
+## How to Run Locally
 
 ### 1. Start the Backend APIs
 Open two separate terminal windows. Navigate to the `/backend` folder in both.
