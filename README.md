@@ -1,4 +1,4 @@
-# Traffic Congestion With AI
+# Traffic Congestion Prediction System With AI
 
 A full-stack, applied-AI concept designed to monitor, detect, and forecast traffic congestion using Deep Learning, Computer Vision.
 ## Features
