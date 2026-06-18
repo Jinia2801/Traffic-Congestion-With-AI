@@ -53,6 +53,5 @@ Open a third terminal window at the root of the project to start the React app.
 npm install
 npm start
 ```
-The dashboard will automatically open in your browser at `http://localhost:3000`.
 
 *(Note: Due to GitHub file size limits, the original heavy `.h5` model files and training CSV datasets are excluded via `.gitignore`. If running from a fresh clone, you will need to generate or provide the models in the `backend/models` directory for the servers to boot.)*
