@@ -1,7 +1,6 @@
 # Traffic Congestion With AI
 
-A full-stack, applied-AI concept designed to monitor, detect, and forecast traffic congestion using Deep Learning, Computer Vision, and real-time social media data. 
-
+A full-stack, applied-AI concept designed to monitor, detect, and forecast traffic congestion using Deep Learning, Computer Vision.
 ## Features
 
 This project tackles traffic intelligence from three different angles, brought together in a single React dashboard:
